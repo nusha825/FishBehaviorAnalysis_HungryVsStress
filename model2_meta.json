@@ -1,0 +1,10 @@
+{
+  "img_size": [
+    224,
+    224
+  ],
+  "class_indices": {
+    "Hungry": 0,
+    "Stress": 1
+  }
+}
